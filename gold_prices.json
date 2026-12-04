@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026年12月04日 10:03",
+  "updated_at": "2026年12月04日 11:01",
   "prices": [
     {
       "name": "田中貴金属",
@@ -22,7 +22,7 @@
       "label": "",
       "url": "https://manekiya.shop/rate",
       "affiliate_url": "https://kaitoriranking.net/url/KIN/MANEKIYA-kin/?hikaku=market-rate",
-      "price": 20662,
+      "price": 21090,
       "is_benchmark": false
     },
     {
@@ -30,7 +30,7 @@
       "label": "",
       "url": "https://daikichi-kaitori.jp/gold/",
       "affiliate_url": "https://kaitoriranking.net/url/KIN/DAIKICHI-kin/?hikaku=market-rate",
-      "price": 20489,
+      "price": 21040,
       "is_benchmark": false
     },
     {
@@ -38,7 +38,7 @@
       "label": "",
       "url": "https://nanboya.com/gold-kaitori/",
       "affiliate_url": "https://kaitoriranking.net/url/KIN/NANBOYA-kin/?hikaku=market-rate",
-      "price": 20489,
+      "price": 21040,
       "is_benchmark": false
     },
     {
@@ -46,7 +46,7 @@
       "label": "",
       "url": "https://buysell-kaitori.com/lp/al/ad-store/lisg/aga/sem/gopla/001_0002.html",
       "affiliate_url": "https://kaitoriranking.net/url/KIN/BUYSELL-kin/?hikaku=market-rate",
-      "price": 20489,
+      "price": 21040,
       "is_benchmark": false
     },
     {
