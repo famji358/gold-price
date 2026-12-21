@@ -1,21 +1,13 @@
 {
-  "updated_at": "2026年12月21日 10:01",
+  "updated_at": "2026年12月21日 15:59",
   "prices": [
     {
       "name": "田中貴金属",
       "label": "ベンチマーク（公式相場）",
       "url": "https://gold.tanaka.co.jp/silver_price/",
       "affiliate_url": "",
-      "price": 20875,
+      "price": 20808,
       "is_benchmark": true
-    },
-    {
-      "name": "まねきや",
-      "label": "",
-      "url": "https://manekiya.shop/rate",
-      "affiliate_url": "https://kaitoriranking.net/url/KIN/MANEKIYA-kin/?hikaku=market-rate",
-      "price": 20900,
-      "is_benchmark": false
     },
     {
       "name": "おたからや",
@@ -26,11 +18,19 @@
       "is_benchmark": false
     },
     {
+      "name": "まねきや",
+      "label": "",
+      "url": "https://manekiya.shop/rate",
+      "affiliate_url": "https://kaitoriranking.net/url/KIN/MANEKIYA-kin/?hikaku=market-rate",
+      "price": 20875,
+      "is_benchmark": false
+    },
+    {
       "name": "買取大吉",
       "label": "",
       "url": "https://daikichi-kaitori.jp/gold/",
       "affiliate_url": "https://kaitoriranking.net/url/KIN/DAIKICHI-kin/?hikaku=market-rate",
-      "price": 20830,
+      "price": 20787,
       "is_benchmark": false
     },
     {
